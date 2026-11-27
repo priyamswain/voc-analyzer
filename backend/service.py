@@ -7,6 +7,7 @@ from __future__ import annotations
 import io
 import json
 import math
+import os
 import threading
 import uuid
 from collections import OrderedDict
@@ -29,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SAMPLE_FILE = ROOT / "data" / "sample_reviews.csv"
 OUTPUT_DIR = ROOT / "outputs"
 MAX_ITEMS = 6            # keep only the most recent datasets / analyses in RAM (old laptop friendly)
-MAX_UPLOAD_MB = 50
+MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "50"))
 ALLOWED_EXT = (".csv", ".tsv", ".xlsx", ".xls", ".json", ".jsonl", ".txt")
 
 

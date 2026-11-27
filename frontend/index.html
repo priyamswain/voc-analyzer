@@ -13,7 +13,7 @@
   <nav class="views">
     <button class="view-btn active" data-view="dashboard">Dashboard</button>
     <button class="view-btn" data-view="live">Live review check</button>
-    <a class="view-btn" href="/docs" target="_blank" rel="noopener">API docs ↗</a>
+    <a class="view-btn" id="docs-link" href="/docs" target="_blank" rel="noopener">API docs ↗</a>
   </nav>
   <div id="server-status" class="status">connecting…</div>
 </header>
@@ -225,6 +225,7 @@
 <div id="toast" class="toast hidden"></div>
 <div id="busy" class="busy hidden"><div class="spinner"></div><div id="busy-msg">Working…</div></div>
 
+<script src="config.js"></script>
 <script src="charts.js"></script>
 <script src="app.js"></script>
 </body>

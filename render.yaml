@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: voc-lens
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -c "import matplotlib.pyplot"
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: MPLCONFIGDIR
+        value: /opt/render/project/src/.mplcache
+      - key: MAX_UPLOAD_MB
+        value: "15"

@@ -1,5 +1,5 @@
 /* VoC Lens frontend: talks to the FastAPI backend, renders inputs and results. */
-const API = location.protocol === "file:" ? "http://127.0.0.1:8000" : "";
+const API = (window.VOC_API || (location.protocol === "file:" ? "http://127.0.0.1:8000" : "")).replace(/\/$/, "");
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -50,9 +50,20 @@ const flags = (v) => String(v || "").split(",").filter((x) => x.trim()).map((f) 
 const stars = (v) => (v === null || v === undefined ? "–" : `${fmt(v, 0)}★`);
 
 // ------------------------------------------------------------------ boot
+async function waitForServer() {
+  for (let i = 0; i < 45; i++) {
+    try { return await api("/api/health"); } catch (e) {
+      $("#server-status").textContent = `waking up server… ${i * 2}s (first visit can take ~1 min)`;
+      $("#server-status").className = "status";
+      await new Promise((r) => setTimeout(r, 2000));
+    }
+  }
+  throw new Error("Server not reachable");
+}
 async function boot() {
+  $("#docs-link").href = API + "/docs";
   try {
-    const h = await api("/api/health");
+    const h = await waitForServer();
     $("#server-status").textContent = `API online · ${h.sentiment_engine}`;
     $("#server-status").className = "status ok";
     state.presets = await api("/api/presets");
