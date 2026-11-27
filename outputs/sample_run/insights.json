@@ -1,0 +1,71 @@
+{
+  "kpis": {
+    "total_reviews": 1404,
+    "products": 3,
+    "positive_pct": 57.1,
+    "neutral_pct": 8.3,
+    "negative_pct": 34.5,
+    "avg_sentiment": 0.128,
+    "avg_rating": 3.23,
+    "csat_pct": 45.3,
+    "avg_words": 15.7,
+    "aspect_coverage_pct": 99.4,
+    "sentiment_engine": "built-in lexicon",
+    "net_sentiment": 22.6,
+    "date_range": "20 Nov 2025 - 20 Nov 2026"
+  },
+  "summary": [
+    "Analysed 1,404 reviews across 3 product(s) (20 Nov 2025 - 20 Nov 2026).",
+    "Overall customer voice is positive: 57.1% positive, 8.3% neutral, 34.5% negative (net sentiment +22.6).",
+    "Average rating is 3.23/5; 45.3% of reviewers gave 4+ stars (CSAT proxy).",
+    "Biggest pain points: Battery (35% negative, mentioned in 34% of reviews); Price / Value (43% negative, mentioned in 21% of reviews); Sound / Audio (30% negative, mentioned in 30% of reviews).",
+    "What customers love: Delivery / Packaging (65% positive), App / Software (65% positive), Build Quality (63% positive).",
+    "Emerging issue: negative 'Battery' mentions rose 1.71x in the last 30 days (15.0% -> 25.6% of reviews).",
+    "42 review(s) contain risk keywords (refund, fraud, safety, etc.) and need direct follow-up.",
+    "Best-perceived product: SonicPods Pro (net +40); weakest: BassBeat X2 (net -2)."
+  ],
+  "recommendations": [
+    {
+      "priority": 1,
+      "aspect": "Battery",
+      "priority_score": 1.71,
+      "action": "URGENT trend: 'Battery' complaints are accelerating - check recent batches, releases or vendor changes.",
+      "evidence": ""
+    },
+    {
+      "priority": 2,
+      "aspect": "Battery",
+      "priority_score": 11.98,
+      "action": "Run battery life QA against the advertised hours; check firmware power management and charger compatibility.",
+      "evidence": "\"The earbud started overheating while charging, dangerous!.\""
+    },
+    {
+      "priority": 3,
+      "aspect": "Price / Value",
+      "priority_score": 9.05,
+      "action": "Benchmark price against competitors; consider bundles, offers or clearer value communication.",
+      "evidence": "\"overpriced for what you get.\""
+    },
+    {
+      "priority": 4,
+      "aspect": "Sound / Audio",
+      "priority_score": 9.03,
+      "action": "Compare audio tuning against competitor benchmarks; consider an EQ update via the app.",
+      "evidence": "\"ANC is useless in traffic.\""
+    },
+    {
+      "priority": 5,
+      "aspect": "Delivery / Packaging",
+      "priority_score": 0,
+      "action": "Amplify 'Delivery / Packaging' in marketing copy, listings and ads - it is the strongest praise driver.",
+      "evidence": ""
+    },
+    {
+      "priority": 6,
+      "aspect": "Escalations",
+      "priority_score": 42,
+      "action": "Respond personally to the 42 flagged high-risk reviews within 24-48h.",
+      "evidence": ""
+    }
+  ]
+}
