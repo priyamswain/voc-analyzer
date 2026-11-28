@@ -75,7 +75,7 @@ pip install -r requirements.txt
 uvicorn backend.main:app --reload
 ```
 
-Then open **http://127.0.0.1:8000** (dashboard) or **http://127.0.0.1:8000/docs** (API explorer).
+https://voc-lens.onrender.com/
 
 ---
 
