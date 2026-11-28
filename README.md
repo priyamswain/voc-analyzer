@@ -78,6 +78,13 @@ https://voc-lens.onrender.com/
 
 ---
 
+sample video --
+
+
+
+https://github.com/user-attachments/assets/af779ba7-4105-4422-84b2-365f954de764
+
+
 ## Using it
 
 1. **Reviews**: upload a file, load the sample (1,500 synthetic earbud reviews with a planted battery problem), or paste one review per line.
