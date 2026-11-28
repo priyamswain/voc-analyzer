@@ -76,6 +76,9 @@ uvicorn backend.main:app --reload
 
 https://voc-lens.onrender.com/
 
+https://dashboard.render.com/web/srv-dc4kqac9v7es73fc7t4g
+
+
 ---
 
 sample video --
