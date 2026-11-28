@@ -39,7 +39,6 @@ voc/                 the NLP engine (pure Python + pandas + scikit-learn)
   report.py/charts.py  Excel + HTML report with matplotlib charts
 ```
 
-FastAPI also serves the frontend, so it's **one process, one port**: http://127.0.0.1:8000
 
 ---
 
